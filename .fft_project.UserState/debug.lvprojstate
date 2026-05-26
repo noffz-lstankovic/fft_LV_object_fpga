@@ -1,0 +1,37 @@
+<Configuration>
+  <Target name="FPGA Target">
+    <EnableDebuggingForAllVIs></EnableDebuggingForAllVIs>
+  </Target>
+  <Target name="My Computer">
+    <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="main_host.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="763"/>
+          <SignalUID value="1870"/>
+          <SignalUID value="1141"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="pomocni_host.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="1091"/>
+          <SignalUID value="389"/>
+        </Generic>
+      </Probes>
+    </VI>
+  </Target>
+</Configuration>
